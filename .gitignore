@@ -1,0 +1,13 @@
+# Java compilado
+*.class
+bin/
+target/
+
+# Node
+node_modules/
+dist/
+
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
