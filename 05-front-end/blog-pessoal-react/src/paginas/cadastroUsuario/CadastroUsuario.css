@@ -1,0 +1,19 @@
+.imagem-cadastro {
+    background-image: url(https://i0.wp.com/metagalaxia.com.br/wp-content/uploads/2022/05/luffy-one-piece-1024x576.webp?resize=1024%2C576&ssl=1);
+    background-repeat: no-repeat;
+    width: 100vh; 
+    min-height: 150vh; 
+    background-size: cover; 
+    background-position: center
+}
+
+.text-decorator-nome {
+    text-decoration: none;
+}
+
+.botao2 {
+    font-weight: bold !important;
+    background-color: #bb0000 !important; 
+    color: rgb(255, 255, 255) !important;
+    margin: 10px !important;
+}
